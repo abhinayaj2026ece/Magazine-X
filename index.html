@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAGAZINE-X | The Historical Broadsheet &amp; Chronicle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=IM+Fell+English:ital@0;1&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="parchment-sheet">
+    <!-- Ornamental Top Masthead -->
+    <header class="masthead">
+      <div class="edition-bar">
+        <span>VOL. I &bull; NO. 1</span>
+        <span>PRINTED BY THE ROYAL PRESS OF KNOWLEDGE</span>
+        <span id="page-indicator">PAGE I OF III</span>
+      </div>
+
+      <h1 class="gazette-title">THE MAGAZINE-X CHRONICLE</h1>
+      <p class="motto">&ldquo;Preserving the Wonders of Antiquity, Science &amp; Forgotten Lore&rdquo;</p>
+
+      <div class="date-banner">
+        <span>ESTABLISHED ANNO DOMINI MDCCCLXXXVI</span>
+        <span>WEDNESDAY, DECEMBER 16, 2026</span>
+        <button id="candle-toggle" class="quill-btn" type="button">Candlelight Mode</button>
+      </div>
+
+      <!-- Multi-Page Broadsheet Navigation -->
+      <nav class="page-tabs" aria-label="Broadsheet Pages">
+        <button class="page-tab-btn active" type="button" onclick="switchPage(1)">Page I: Front Dispatches</button>
+        <button class="page-tab-btn" type="button" onclick="switchPage(2)">Page II: Curiosities &amp; Patents</button>
+        <button class="page-tab-btn" type="button" onclick="switchPage(3)">Page III: Letters &amp; Royal Notices</button>
+      </nav>
+    </header>
+
+    <!-- ================= PAGE I: FRONT DISPATCHES ================= -->
+    <section id="page-1" class="gazette-page active-page">
+      <div class="sub-nav" id="category-nav">
+        <button class="filter-btn active" type="button" data-cat="all">All Dispatches</button>
+        <span class="ornament">&#10087;</span>
+        <button class="filter-btn" type="button" data-cat="Antiquity">Antiquity</button>
+        <span class="ornament">&#10087;</span>
+        <button class="filter-btn" type="button" data-cat="Inventions">Early Inventions</button>
+        <span class="ornament">&#10087;</span>
+        <button class="filter-btn" type="button" data-cat="Expeditions">Expeditions</button>
+      </div>
+
+      <div class="broadsheet-grid">
+        <section class="lead-dispatch">
+          <div class="dispatch-label">EXTRAORDINARY DISPATCH &bull; ANTIQUITY</div>
+          <h2 class="lead-headline">THE LOST CLOCKWORK OF ANTIKYTHERA: HOW ANCIENT ASTRONOMERS MAPPED THE HEAVENS IN BRONZE</h2>
+          <p class="byline">By Prof. Arthur Pendelton, Fellow of the Royal Society of Antiquaries</p>
+
+          <div class="lead-columns">
+            <p class="drop-cap">
+              Recovered from the silent depths of the Aegean Sea, a corroded lump of bronze gears has rewritten our understanding of the ancient world. Far from simple sundials, Greek artisans over two millennia ago crafted an intricate mechanical cosmos capable of predicting eclipses and planetary motions with astonishing precision.
+            </p>
+            <p>
+              Scholars examining the surviving thirty-seven meshing gearwheels have uncovered inscriptions detailing the Metonic cycle and the timing of the ancient Olympic Games. Every turn of its hand-cranked dial mirrored the celestial dance above the Mediterranean.
+            </p>
+          </div>
+
+          <button class="read-scroll-btn" type="button" onclick="openScroll(0)">Unroll Full Manuscript &raquo;</button>
+        </section>
+
+        <div class="vertical-divider"></div>
+
+        <aside class="side-dispatches">
+          <h3 class="column-header">TELEGRAPHIC BULLETINS</h3>
+          <div id="articles-list" class="dispatch-list"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= PAGE II: CURIOSITIES & PATENTS ================= -->
+    <section id="page-2" class="gazette-page">
+      <div class="page-banner">
+        <h2>THE ILLUSTRATED LEDGER OF CURIOSITIES &amp; PATENTS</h2>
+        <p>Remarkable Contraptions, Forgotten Arts &amp; Marvels of Natural Philosophy</p>
+      </div>
+
+      <div class="three-col-grid">
+        <article class="cabinet-card">
+          <div class="patent-badge">PATENT NO. 1842-A</div>
+          <h3>THE STEAM-DRIVEN DIFFERENCE ENGINE</h3>
+          <p class="byline">Filed by C. Babbage, Esq.</p>
+          <p class="drop-cap">
+            Designed to banish human error from astronomical and navigational tables forever, this towering assembly of vertical brass shafts calculates polynomial functions using pure mechanical motion and steam power.
+          </p>
+          <button class="article-link" type="button" onclick="openScroll(4)">Inspect Blueprint Notes &rarr;</button>
+        </article>
+
+        <article class="cabinet-card">
+          <div class="patent-badge">ARCHIVE NO. 0914-C</div>
+          <h3>THE LOST SECRET OF DAMASCUS STEEL</h3>
+          <p class="byline">Recorded by Metallurgist Ibn al-Kindi</p>
+          <p class="drop-cap">
+            Renowned across continents for its flowing water-like surface patterns and unmatched edge retention, ancient blades forged from wootz ingots utilized carbon nanotubes centuries before modern laboratories named them.
+          </p>
+          <button class="article-link" type="button" onclick="openScroll(5)">Inspect Treatise &rarr;</button>
+        </article>
+
+        <article class="cabinet-card">
+          <div class="patent-badge">EXPEDITION LOG 1799</div>
+          <h3>THE ROSETTA STONE &amp; DECIPHERING EGYPT</h3>
+          <p class="byline">Translated by J.F. Champollion</p>
+          <p class="drop-cap">
+            Carved in three distinct scripts&mdash;Hieroglyphic, Demotic, and Ancient Greek&mdash;a single slab of granodiorite unlocked three thousand years of silent pharaonic history for modern scholars.
+          </p>
+          <button class="article-link" type="button" onclick="openScroll(6)">Inspect Translation &rarr;</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= PAGE III: LETTERS & ROYAL NOTICES ================= -->
+    <section id="page-3" class="gazette-page">
+      <div class="page-banner">
+        <h2>PUBLIC NOTICES, CLASSIFIEDS &amp; READERS&rsquo; LETTERS</h2>
+        <p>Correspondence Delivered by Post-Coach &amp; Packet Steamer</p>
+      </div>
+
+      <div class="broadsheet-grid">
+        <div class="letters-column">
+          <h3 class="column-header">LETTERS TO THE EDITOR</h3>
+          <div id="letters-feed">
+            <div class="letter-box">
+              <p class="letter-meta">From: <strong>Dr. H. Moriarty, Cambridge</strong> &bull; Dec 12</p>
+              <p>&ldquo;Sir, your recent treatise on celestial navigation omits the crucial role of the marine chronometer in solving the longitude problem at sea!&rdquo;</p>
+            </div>
+            <div class="letter-box">
+              <p class="letter-meta">From: <strong>Miss Clara Oswald, Edinburgh</strong> &bull; Dec 14</p>
+              <p>&ldquo;Pray publish more dispatches concerning women mathematicians and natural philosophers whose notebooks remain hidden in university vaults.&rdquo;</p>
+            </div>
+          </div>
+
+          <form id="letter-form" class="quill-form">
+            <h4>Submit a Letter by Telegraph</h4>
+            <input type="text" id="sender-name" placeholder="Your Name &amp; City (e.g., A. Turing, Bletchley)" required />
+            <textarea id="sender-message" rows="3" placeholder="Pen your message to the Chronicle..." required></textarea>
+            <button type="submit" class="read-scroll-btn">Dispatch Letter &raquo;</button>
+          </form>
+        </div>
+
+        <div class="vertical-divider"></div>
+
+        <aside class="notices-column">
+          <h3 class="column-header">CLASSIFIED ADVERTISEMENTS</h3>
+          <div class="classified-ad">
+            <strong>WANTED: APPRENTICE CLOCKMAKER</strong>
+            <p>Must possess steady hands, keen eyesight, and familiarity with escapements and brass gearing. Apply at 22B Fleet Street.</p>
+          </div>
+          <div class="classified-ad">
+            <strong>FOR SALE: BRASS ASTROLABE</strong>
+            <p>Finely engraved 17th-century Persian astrolabe with five latitude plates. Ideal for astronomers and mariners.</p>
+          </div>
+          <div class="classified-ad">
+            <strong>ROYAL SOCIETY LECTURE</strong>
+            <p>This Friday at 7 PM: &ldquo;On the Invisible Waves of Electromagnetism&rdquo; with live spark-gap demonstrations.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Bottom Page Turn Controls -->
+    <div class="page-turner">
+      <button id="prev-page-btn" class="quill-btn" type="button" onclick="changePage(-1)" disabled>&laquo; Previous Page</button>
+      <span id="bottom-page-label">Page I of III</span>
+      <button id="next-page-btn" class="quill-btn" type="button" onclick="changePage(1)">Next Page &raquo;</button>
+    </div>
+
+    <!-- Vintage Footer -->
+    <footer class="gazette-footer">
+      <div class="footer-ornament">&#10086; &mdash; FINIS &mdash; &#10086;</div>
+      <p>Published &amp; Archived on GitHub &bull; All Rights Reserved by the Editors of Magazine-X</p>
+    </footer>
+  </div>
+
+  <!-- Manuscript Reader Modal -->
+  <div class="scroll-modal" id="scroll-modal" role="dialog" aria-modal="true">
+    <div class="scroll-paper">
+      <button class="close-seal" type="button" onclick="closeScroll()" title="Close Manuscript">&#10006;</button>
+      <div class="dispatch-label" id="modal-cat"></div>
+      <h2 id="modal-title" class="modal-headline"></h2>
+      <p class="byline" id="modal-author"></p>
+      <hr class="ink-rule" />
+      <div id="modal-body" class="modal-text"></div>
+      <div class="wax-seal">MX</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
